@@ -13,7 +13,7 @@
   "dependencies": {
     "@platejs/basic-nodes": "^49.0.0",
     "@platejs/markdown": "^49.0.0",
-    "diff": "^7.0.0",
+    "diff": "^8.0.3",
     "lib0": "^0.2.99",
     "platejs": "^49.0.0",
     "react": "^18.3.1",
